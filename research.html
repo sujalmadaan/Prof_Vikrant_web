@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Areas | Dr. Vikrant Verma | Multiphase Flows Lab | IIT Delhi</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Dr. Vikrant Verma</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="research.html" class="active">Research</a>
+                <a href="projects.html">Projects</a>
+                <a href="people.html">People</a>
+                <a href="publications.html">Publications</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="slideshow">
+        <h2 class="section-title">Research Highlights</h2>
+        <div class="slideshow-container">
+            <div class="slide active">
+                <img src="assets/Slide1.JPG" alt="Research Slide 1">
+            </div>
+            <div class="slide">
+                <img src="assets/Slide2.JPG" alt="Research Slide 2">
+            </div>
+            <div class="slide">
+                <img src="assets/Slide3.JPG" alt="Research Slide 3">
+            </div>
+            <div class="slide">
+                <img src="assets/Slide4.JPG" alt="Research Slide 4">
+            </div>
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+            <div class="dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="research">
+        <h2 class="section-title">Research Areas</h2>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-wind"></i></div>
+                <h3>Multiphase Flow Reactors & Fluidization</h3>
+                <p>Advanced reactor design and optimization for gas-solid systems using multiphase flow principles.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-cubes"></i></div>
+                <h3>Computational & Mathematical Modeling</h3>
+                <p>Complex granular flow analysis using advanced numerical techniques and computational methods.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-microchip"></i></div>
+                <h3>Numerical Solvers Development</h3>
+                <p>Development of TFM, DEM, MP-PIC, and CPM methodologies for accurate multiphase flow simulation.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-arrows-alt"></i></div>
+                <h3>Fluid-Particle Interactions</h3>
+                <p>Momentum, energy, and species balance in complex fluid-particle systems with rigorous fundamentals.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-cubes"></i></div>
+                <h3>Bulk Solid Handling & Transport</h3>
+                <p>Mixing, segregation, and transport phenomena in bulk solids handling operations.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Granular Flow Rheology</h3>
+                <p>Constitutive modeling and characterization of rheological behavior in granular flows.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Carbon Capture Technology</h3>
+                <p>Design and optimization of solid sorbent systems for carbon capture and storage applications.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulation-videos">
+        <h2 class="section-title">Simulation Videos</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Media1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Simulation 1</p>
+            </div>
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Media2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Simulation 2</p>
+            </div>
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Media3.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Simulation 3</p>
+            </div>
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Media4.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Simulation 4</p>
+            </div>
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Media5.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Simulation 5</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Subsection 1: Effect of Superficial Velocity -->
+    <section id="research-subsection-1" class="research-subsection">
+        <div class="subsection-content">
+            <h2 class="section-title">Effect of Superficial Velocity on Bed Hydrodynamics</h2>
+            
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/a1.png', 'Velocity vector field at U/U_mf = 1.4')">
+                        <img src="assets/a1.png" alt="Velocity vector field a1">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/a2.png', 'Velocity vector field at U/U_mf = 1.6')">
+                        <img src="assets/a2.png" alt="Velocity vector field a2">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/a3.png', 'Velocity vector field at U/U_mf = 1.8')">
+                        <img src="assets/a3.png" alt="Velocity vector field a3">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/a4.png', 'Velocity vector field at U/U_mf = 2.0')">
+                        <img src="assets/a4.png" alt="Velocity vector field a4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-caption">
+                <p>Velocity vector fields in a fluidized bed at different superficial gas velocities (U/U<sub>mf</sub> = 1.4–2.0), showing the spatial distribution of gas–solid flow within the column.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Subsection 2: Effect of Hydrodynamic Forces -->
+    <section id="research-subsection-2" class="research-subsection">
+        <div class="subsection-content">
+            <h2 class="section-title">Effect of Hydrodynamic Forces on Particle Motion</h2>
+            
+            <div class="image-gallery compact">
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/b1.png', 'Particle motion with drag model')">
+                        <img src="assets/b1.png" alt="Hydrodynamic forces b1">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/b2.png', 'Particle motion with lift model')">
+                        <img src="assets/b2.png" alt="Hydrodynamic forces b2">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image" onclick="openLightbox('assets/b3.png', 'Particle motion with drag, lift, and torque models')">
+                        <img src="assets/b3.png" alt="Hydrodynamic forces b3">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-caption">
+                <p>Particle-scale simulations illustrating the effect of different hydrodynamic force models (drag, lift, and torque) on particle motion in a fluidized bed.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p>
+                    <i class="fas fa-map-marker-alt"></i> Room 3B-15, Block III<br>
+                    IIT Delhi, Hauz Khas<br>
+                    New Delhi 110016
+                </p>
+                <p><i class="fas fa-envelope"></i> vvikrant@iitd.ac.in</p>
+                <p><i class="fas fa-phone"></i> +91-11-2659 1038</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <p><a href="https://scholar.google.com/citations?user=2yIJoo4AAAAJ&hl=en">Google Scholar Profile</a></p>
+                <p><a href="https://chemical.iitd.ac.in/">Dept. of Chemical Engineering</a></p>
+                <p><a href="https://vvikrant.wordpress.com/">Group Website</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Join Our Team</h4>
+                <p>We are looking for motivated PhD students and JRFs interested in CFD and granular flows. Please email your CV if interested.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem; opacity: 0.5; font-size: 0.8rem;">
+            &copy; 2026 Dr. Vikrant Verma. Designed for IIT Delhi.
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" class="lightbox-image" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        function openLightbox(imageSrc, caption) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            lightboxImage.src = imageSrc;
+            lightboxCaption.textContent = caption;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close lightbox when clicking outside the image
+        document.getElementById('lightbox').addEventListener('click', function(event) {
+            if (event.target === this) {
+                closeLightbox();
+            }
+        });
+        
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
